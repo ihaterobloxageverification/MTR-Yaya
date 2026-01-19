@@ -1,0 +1,650 @@
+local OrionLib = loadstring(game:HttpGet(('https://raw.githubusercontent.com/jensonhirst/Orion/main/source')))()
+local Window = OrionLib:MakeWindow({Name = "MTR Hub Remake", HidePremium = false, SaveConfig = true, ConfigFolder = "OrionTest"})
+
+local Tab = Window:MakeTab({
+	Name = "Raig Squads",
+	Icon = "rbxassetid://4483345998",
+	PremiumOnly = false
+})
+
+local Section = Tab:AddSection({
+	Name = "Regular Raig Squads"
+})
+
+
+Tab:AddButton({
+	Name = "Raig Squad 1 (10 Melees)",
+	Callback = function()
+      		print("button pressed")
+	  local args = {
+	"SpawnUnit",
+	{
+		Team = "Raig",
+		Torso = game:GetService("Players").LocalPlayer.Character:WaitForChild("Torso"),
+		Armor = "None",
+		Unit = "RAIG Savager"
+	}
+}
+game:GetService("Players").LocalPlayer:WaitForChild("PlayerGui"):WaitForChild("SpawnMenu"):WaitForChild("GuiFunction"):InvokeServer(unpack(args))
+local args = {
+	"SpawnUnit",
+	{
+		Team = "Raig",
+		Torso = game:GetService("Players").LocalPlayer.Character:WaitForChild("Torso"),
+		Armor = "None",
+		Unit = "RAIG Savager"
+	}
+}
+game:GetService("Players").LocalPlayer:WaitForChild("PlayerGui"):WaitForChild("SpawnMenu"):WaitForChild("GuiFunction"):InvokeServer(unpack(args))
+local args = {
+	"SpawnUnit",
+	{
+		Team = "Raig",
+		Torso = game:GetService("Players").LocalPlayer.Character:WaitForChild("Torso"),
+		Armor = "None",
+		Unit = "RAIG Savager"
+	}
+}
+game:GetService("Players").LocalPlayer:WaitForChild("PlayerGui"):WaitForChild("SpawnMenu"):WaitForChild("GuiFunction"):InvokeServer(unpack(args))
+local args = {
+	"SpawnUnit",
+	{
+		Team = "Raig",
+		Torso = game:GetService("Players").LocalPlayer.Character:WaitForChild("Torso"),
+		Armor = "None",
+		Unit = "RAIG Savager"
+	}
+}
+game:GetService("Players").LocalPlayer:WaitForChild("PlayerGui"):WaitForChild("SpawnMenu"):WaitForChild("GuiFunction"):InvokeServer(unpack(args))
+local args = {
+	"SpawnUnit",
+	{
+		Team = "Raig",
+		Torso = game:GetService("Players").LocalPlayer.Character:WaitForChild("Torso"),
+		Armor = "None",
+		Unit = "RAIG Savager"
+	}
+}
+game:GetService("Players").LocalPlayer:WaitForChild("PlayerGui"):WaitForChild("SpawnMenu"):WaitForChild("GuiFunction"):InvokeServer(unpack(args))
+local args = {
+	"SpawnUnit",
+	{
+		Team = "Raig",
+		Torso = game:GetService("Players").LocalPlayer.Character:WaitForChild("Torso"),
+		Armor = "None",
+		Unit = "RAIG Savager"
+	}
+}
+game:GetService("Players").LocalPlayer:WaitForChild("PlayerGui"):WaitForChild("SpawnMenu"):WaitForChild("GuiFunction"):InvokeServer(unpack(args))
+local args = {
+	"SpawnUnit",
+	{
+		Team = "Raig",
+		Torso = game:GetService("Players").LocalPlayer.Character:WaitForChild("Torso"),
+		Armor = "None",
+		Unit = "RAIG Savager"
+	}
+}
+game:GetService("Players").LocalPlayer:WaitForChild("PlayerGui"):WaitForChild("SpawnMenu"):WaitForChild("GuiFunction"):InvokeServer(unpack(args))
+local args = {
+	"SpawnUnit",
+	{
+		Team = "Raig",
+		Torso = game:GetService("Players").LocalPlayer.Character:WaitForChild("Torso"),
+		Armor = "None",
+		Unit = "RAIG Savager"
+	}
+}
+game:GetService("Players").LocalPlayer:WaitForChild("PlayerGui"):WaitForChild("SpawnMenu"):WaitForChild("GuiFunction"):InvokeServer(unpack(args))
+local args = {
+	"SpawnUnit",
+	{
+		Team = "Raig",
+		Torso = game:GetService("Players").LocalPlayer.Character:WaitForChild("Torso"),
+		Armor = "None",
+		Unit = "RAIG Savager"
+	}
+}
+game:GetService("Players").LocalPlayer:WaitForChild("PlayerGui"):WaitForChild("SpawnMenu"):WaitForChild("GuiFunction"):InvokeServer(unpack(args))
+local args = {
+	"SpawnUnit",
+	{
+		Team = "Raig",
+		Torso = game:GetService("Players").LocalPlayer.Character:WaitForChild("Torso"),
+		Armor = "None",
+		Unit = "RAIG Savager"
+	}
+}
+game:GetService("Players").LocalPlayer:WaitForChild("PlayerGui"):WaitForChild("SpawnMenu"):WaitForChild("GuiFunction"):InvokeServer(unpack(args))
+
+  	end    
+})
+
+
+Tab:AddButton({
+	Name = "Raig Armoured Squad (1 tank 5 Ranged)",
+	Callback = function()
+      		print("button pressed")
+	  local args = {
+	"SpawnUnit",
+	{
+		Team = "Raig",
+		Torso = game:GetService("Players").LocalPlayer.Character:WaitForChild("Torso"),
+		Armor = "None",
+		Unit = "Raig Gunner"
+	}
+}
+game:GetService("Players").LocalPlayer:WaitForChild("PlayerGui"):WaitForChild("SpawnMenu"):WaitForChild("GuiFunction"):InvokeServer(unpack(args))
+local args = {
+	"SpawnUnit",
+	{
+		Team = "Raig",
+		Torso = game:GetService("Players").LocalPlayer.Character:WaitForChild("Torso"),
+		Armor = "None",
+		Unit = "Raig Gunner"
+	}
+}
+game:GetService("Players").LocalPlayer:WaitForChild("PlayerGui"):WaitForChild("SpawnMenu"):WaitForChild("GuiFunction"):InvokeServer(unpack(args))
+local args = {
+	"SpawnUnit",
+	{
+		Team = "Raig",
+		Torso = game:GetService("Players").LocalPlayer.Character:WaitForChild("Torso"),
+		Armor = "None",
+		Unit = "Raig Gunner"
+	}
+}
+game:GetService("Players").LocalPlayer:WaitForChild("PlayerGui"):WaitForChild("SpawnMenu"):WaitForChild("GuiFunction"):InvokeServer(unpack(args))
+local args = {
+	"SpawnUnit",
+	{
+		Team = "Raig",
+		Torso = game:GetService("Players").LocalPlayer.Character:WaitForChild("Torso"),
+		Armor = "None",
+		Unit = "Raig Gunner"
+	}
+}
+game:GetService("Players").LocalPlayer:WaitForChild("PlayerGui"):WaitForChild("SpawnMenu"):WaitForChild("GuiFunction"):InvokeServer(unpack(args))
+local args = {
+	"SpawnUnit",
+	{
+		Team = "Raig",
+		Torso = game:GetService("Players").LocalPlayer.Character:WaitForChild("Torso"),
+		Armor = "None",
+		Unit = "Raig Gunner"
+	}
+}
+game:GetService("Players").LocalPlayer:WaitForChild("PlayerGui"):WaitForChild("SpawnMenu"):WaitForChild("GuiFunction"):InvokeServer(unpack(args))
+local args = {
+	"SpawnUnit",
+	{
+		Team = "Raig",
+		Torso = game:GetService("Players").LocalPlayer.Character:WaitForChild("Torso"),
+		Armor = "None",
+		Unit = "Human Tonk"
+	}
+}
+game:GetService("Players").LocalPlayer:WaitForChild("PlayerGui"):WaitForChild("SpawnMenu"):WaitForChild("GuiFunction"):InvokeServer(unpack(args))
+
+  	end    
+})
+
+
+Tab:AddButton({
+	Name = "Raig Heavy Armoured Squad (4 Heavy Armoured Ranged, 1 tank)",
+	Callback = function()
+      		print("button pressed")
+	  local args = {
+	"SpawnUnit",
+	{
+		Team = "Raig",
+		Torso = game:GetService("Players").LocalPlayer.Character:WaitForChild("Torso"),
+		Armor = "Fat",
+		Unit = "Raig Gunner"
+	}
+}
+game:GetService("Players").LocalPlayer:WaitForChild("PlayerGui"):WaitForChild("SpawnMenu"):WaitForChild("GuiFunction"):InvokeServer(unpack(args))
+local args = {
+	"SpawnUnit",
+	{
+		Team = "Raig",
+		Torso = game:GetService("Players").LocalPlayer.Character:WaitForChild("Torso"),
+		Armor = "Fat",
+		Unit = "Raig Gunner"
+	}
+}
+game:GetService("Players").LocalPlayer:WaitForChild("PlayerGui"):WaitForChild("SpawnMenu"):WaitForChild("GuiFunction"):InvokeServer(unpack(args))
+local args = {
+	"SpawnUnit",
+	{
+		Team = "Raig",
+		Torso = game:GetService("Players").LocalPlayer.Character:WaitForChild("Torso"),
+		Armor = "Fat",
+		Unit = "Raig Gunner"
+	}
+}
+game:GetService("Players").LocalPlayer:WaitForChild("PlayerGui"):WaitForChild("SpawnMenu"):WaitForChild("GuiFunction"):InvokeServer(unpack(args))
+local args = {
+	"SpawnUnit",
+	{
+		Team = "Raig",
+		Torso = game:GetService("Players").LocalPlayer.Character:WaitForChild("Torso"),
+		Armor = "Fat",
+		Unit = "Raig Gunner"
+	}
+}
+game:GetService("Players").LocalPlayer:WaitForChild("PlayerGui"):WaitForChild("SpawnMenu"):WaitForChild("GuiFunction"):InvokeServer(unpack(args))
+local args = {
+	"SpawnUnit",
+	{
+		Team = "Raig",
+		Torso = game:GetService("Players").LocalPlayer.Character:WaitForChild("Torso"),
+		Armor = "None",
+		Unit = "Human Tonk"
+	}
+}
+game:GetService("Players").LocalPlayer:WaitForChild("PlayerGui"):WaitForChild("SpawnMenu"):WaitForChild("GuiFunction"):InvokeServer(unpack(args))
+
+  	end    
+})
+
+
+Tab:AddButton({
+	Name = "CODENAME RAIGING_MUTANTS",
+	Callback = function()
+      		print("button pressed")
+	  local args = {
+	"SpawnUnit",
+	{
+		Team = "Raig",
+		Torso = game:GetService("Players").LocalPlayer.Character:WaitForChild("Torso"),
+		Armor = "None",
+		Unit = "Raiging Creep"
+	}
+}
+game:GetService("Players").LocalPlayer:WaitForChild("PlayerGui"):WaitForChild("SpawnMenu"):WaitForChild("GuiFunction"):InvokeServer(unpack(args))
+local args = {
+	"SpawnUnit",
+	{
+		Team = "Raig",
+		Torso = game:GetService("Players").LocalPlayer.Character:WaitForChild("Torso"),
+		Armor = "None",
+		Unit = "Horrifying Brute"
+	}
+}
+game:GetService("Players").LocalPlayer:WaitForChild("PlayerGui"):WaitForChild("SpawnMenu"):WaitForChild("GuiFunction"):InvokeServer(unpack(args))
+local args = {
+	"SpawnUnit",
+	{
+		Team = "Raig",
+		Torso = game:GetService("Players").LocalPlayer.Character:WaitForChild("Torso"),
+		Armor = "None",
+		Unit = "Deformed Sufferer"
+	}
+}
+game:GetService("Players").LocalPlayer:WaitForChild("PlayerGui"):WaitForChild("SpawnMenu"):WaitForChild("GuiFunction"):InvokeServer(unpack(args))
+local args = {
+	"SpawnUnit",
+	{
+		Team = "Raig",
+		Torso = game:GetService("Players").LocalPlayer.Character:WaitForChild("Torso"),
+		Armor = "None",
+		Unit = "Infectionous Being"
+	}
+}
+game:GetService("Players").LocalPlayer:WaitForChild("PlayerGui"):WaitForChild("SpawnMenu"):WaitForChild("GuiFunction"):InvokeServer(unpack(args))
+local args = {
+	"SpawnUnit",
+	{
+		Team = "Raig",
+		Torso = game:GetService("Players").LocalPlayer.Character:WaitForChild("Torso"),
+		Armor = "None",
+		Unit = "Hivehead"
+	}
+}
+game:GetService("Players").LocalPlayer:WaitForChild("PlayerGui"):WaitForChild("SpawnMenu"):WaitForChild("GuiFunction"):InvokeServer(unpack(args))
+local args = {
+	"SpawnUnit",
+	{
+		Team = "Raig",
+		Torso = game:GetService("Players").LocalPlayer.Character:WaitForChild("Torso"),
+		Armor = "None",
+		Unit = "Diabolical Hivemind"
+	}
+}
+game:GetService("Players").LocalPlayer:WaitForChild("PlayerGui"):WaitForChild("SpawnMenu"):WaitForChild("GuiFunction"):InvokeServer(unpack(args))
+
+  	end    
+})
+
+
+Tab:AddButton({
+	Name = "Raig Squad 2 (10 Ranged)",
+	Callback = function()
+      		print("button pressed")
+		local args = {
+	"SpawnUnit",
+	{
+		Team = "Raig",
+		Torso = game:GetService("Players").LocalPlayer.Character:WaitForChild("Torso"),
+		Armor = "None",
+		Unit = "Raig Gunner"
+	}
+}
+game:GetService("Players").LocalPlayer:WaitForChild("PlayerGui"):WaitForChild("SpawnMenu"):WaitForChild("GuiFunction"):InvokeServer(unpack(args))
+local args = {
+	"SpawnUnit",
+	{
+		Team = "Raig",
+		Torso = game:GetService("Players").LocalPlayer.Character:WaitForChild("Torso"),
+		Armor = "None",
+		Unit = "Raig Gunner"
+	}
+}
+game:GetService("Players").LocalPlayer:WaitForChild("PlayerGui"):WaitForChild("SpawnMenu"):WaitForChild("GuiFunction"):InvokeServer(unpack(args))
+local args = {
+	"SpawnUnit",
+	{
+		Team = "Raig",
+		Torso = game:GetService("Players").LocalPlayer.Character:WaitForChild("Torso"),
+		Armor = "None",
+		Unit = "Raig Gunner"
+	}
+}
+game:GetService("Players").LocalPlayer:WaitForChild("PlayerGui"):WaitForChild("SpawnMenu"):WaitForChild("GuiFunction"):InvokeServer(unpack(args))
+local args = {
+	"SpawnUnit",
+	{
+		Team = "Raig",
+		Torso = game:GetService("Players").LocalPlayer.Character:WaitForChild("Torso"),
+		Armor = "None",
+		Unit = "Raig Gunner"
+	}
+}
+game:GetService("Players").LocalPlayer:WaitForChild("PlayerGui"):WaitForChild("SpawnMenu"):WaitForChild("GuiFunction"):InvokeServer(unpack(args))
+local args = {
+	"SpawnUnit",
+	{
+		Team = "Raig",
+		Torso = game:GetService("Players").LocalPlayer.Character:WaitForChild("Torso"),
+		Armor = "None",
+		Unit = "Raig Gunner"
+	}
+}
+game:GetService("Players").LocalPlayer:WaitForChild("PlayerGui"):WaitForChild("SpawnMenu"):WaitForChild("GuiFunction"):InvokeServer(unpack(args))
+local args = {
+	"SpawnUnit",
+	{
+		Team = "Raig",
+		Torso = game:GetService("Players").LocalPlayer.Character:WaitForChild("Torso"),
+		Armor = "None",
+		Unit = "Raig Gunner"
+	}
+}
+game:GetService("Players").LocalPlayer:WaitForChild("PlayerGui"):WaitForChild("SpawnMenu"):WaitForChild("GuiFunction"):InvokeServer(unpack(args))
+local args = {
+	"SpawnUnit",
+	{
+		Team = "Raig",
+		Torso = game:GetService("Players").LocalPlayer.Character:WaitForChild("Torso"),
+		Armor = "None",
+		Unit = "Raig Gunner"
+	}
+}
+game:GetService("Players").LocalPlayer:WaitForChild("PlayerGui"):WaitForChild("SpawnMenu"):WaitForChild("GuiFunction"):InvokeServer(unpack(args))
+local args = {
+	"SpawnUnit",
+	{
+		Team = "Raig",
+		Torso = game:GetService("Players").LocalPlayer.Character:WaitForChild("Torso"),
+		Armor = "None",
+		Unit = "Raig Gunner"
+	}
+}
+game:GetService("Players").LocalPlayer:WaitForChild("PlayerGui"):WaitForChild("SpawnMenu"):WaitForChild("GuiFunction"):InvokeServer(unpack(args))
+local args = {
+	"SpawnUnit",
+	{
+		Team = "Raig",
+		Torso = game:GetService("Players").LocalPlayer.Character:WaitForChild("Torso"),
+		Armor = "None",
+		Unit = "Raig Gunner"
+	}
+}
+game:GetService("Players").LocalPlayer:WaitForChild("PlayerGui"):WaitForChild("SpawnMenu"):WaitForChild("GuiFunction"):InvokeServer(unpack(args))
+local args = {
+	"SpawnUnit",
+	{
+		Team = "Raig",
+		Torso = game:GetService("Players").LocalPlayer.Character:WaitForChild("Torso"),
+		Armor = "None",
+		Unit = "Raig Gunner"
+	}
+}
+game:GetService("Players").LocalPlayer:WaitForChild("PlayerGui"):WaitForChild("SpawnMenu"):WaitForChild("GuiFunction"):InvokeServer(unpack(args))
+
+  	end    
+})
+
+
+Tab:AddButton({
+	Name = "Plan B",
+	Callback = function()
+      		print("button pressed")
+	  local args = {
+	"SpawnUnit",
+	{
+		Team = "Raig",
+		Torso = game:GetService("Players").LocalPlayer.Character:WaitForChild("Torso"),
+		Armor = "None",
+		Unit = "Human Tonk"
+	}
+}
+game:GetService("Players").LocalPlayer:WaitForChild("PlayerGui"):WaitForChild("SpawnMenu"):WaitForChild("GuiFunction"):InvokeServer(unpack(args))
+local args = {
+	"SpawnUnit",
+	{
+		Team = "Raig",
+		Torso = game:GetService("Players").LocalPlayer.Character:WaitForChild("Torso"),
+		Armor = "None",
+		Unit = "Human Tonk"
+	}
+}
+game:GetService("Players").LocalPlayer:WaitForChild("PlayerGui"):WaitForChild("SpawnMenu"):WaitForChild("GuiFunction"):InvokeServer(unpack(args))
+local args = {
+	"SpawnUnit",
+	{
+		Team = "Raig",
+		Torso = game:GetService("Players").LocalPlayer.Character:WaitForChild("Torso"),
+		Armor = "None",
+		Unit = "Human Tonk"
+	}
+}
+game:GetService("Players").LocalPlayer:WaitForChild("PlayerGui"):WaitForChild("SpawnMenu"):WaitForChild("GuiFunction"):InvokeServer(unpack(args))
+local args = {
+	"SpawnUnit",
+	{
+		Team = "Raig",
+		Torso = game:GetService("Players").LocalPlayer.Character:WaitForChild("Torso"),
+		Armor = "None",
+		Unit = "Human Tonk"
+	}
+}
+game:GetService("Players").LocalPlayer:WaitForChild("PlayerGui"):WaitForChild("SpawnMenu"):WaitForChild("GuiFunction"):InvokeServer(unpack(args))
+local args = {
+	"SpawnUnit",
+	{
+		Team = "Raig",
+		Torso = game:GetService("Players").LocalPlayer.Character:WaitForChild("Torso"),
+		Armor = "None",
+		Unit = "Human Tonk"
+	}
+}
+game:GetService("Players").LocalPlayer:WaitForChild("PlayerGui"):WaitForChild("SpawnMenu"):WaitForChild("GuiFunction"):InvokeServer(unpack(args))
+local args = {
+	"SpawnUnit",
+	{
+		Team = "Raig",
+		Torso = game:GetService("Players").LocalPlayer.Character:WaitForChild("Torso"),
+		Armor = "None",
+		Unit = "Human Tonk"
+	}
+}
+game:GetService("Players").LocalPlayer:WaitForChild("PlayerGui"):WaitForChild("SpawnMenu"):WaitForChild("GuiFunction"):InvokeServer(unpack(args))
+local args = {
+	"SpawnUnit",
+	{
+		Team = "Raig",
+		Torso = game:GetService("Players").LocalPlayer.Character:WaitForChild("Torso"),
+		Armor = "None",
+		Unit = "Human Tonk"
+	}
+}
+game:GetService("Players").LocalPlayer:WaitForChild("PlayerGui"):WaitForChild("SpawnMenu"):WaitForChild("GuiFunction"):InvokeServer(unpack(args))
+local args = {
+	"SpawnUnit",
+	{
+		Team = "Raig",
+		Torso = game:GetService("Players").LocalPlayer.Character:WaitForChild("Torso"),
+		Armor = "None",
+		Unit = "Human Tonk"
+	}
+}
+game:GetService("Players").LocalPlayer:WaitForChild("PlayerGui"):WaitForChild("SpawnMenu"):WaitForChild("GuiFunction"):InvokeServer(unpack(args))
+local args = {
+	"SpawnUnit",
+	{
+		Team = "Raig",
+		Torso = game:GetService("Players").LocalPlayer.Character:WaitForChild("Torso"),
+		Armor = "None",
+		Unit = "Human Tonk"
+	}
+}
+game:GetService("Players").LocalPlayer:WaitForChild("PlayerGui"):WaitForChild("SpawnMenu"):WaitForChild("GuiFunction"):InvokeServer(unpack(args))
+local args = {
+	"SpawnUnit",
+	{
+		Team = "Raig",
+		Torso = game:GetService("Players").LocalPlayer.Character:WaitForChild("Torso"),
+		Armor = "None",
+		Unit = "Human Tonk"
+	}
+}
+game:GetService("Players").LocalPlayer:WaitForChild("PlayerGui"):WaitForChild("SpawnMenu"):WaitForChild("GuiFunction"):InvokeServer(unpack(args))
+local args = {
+	"SpawnUnit",
+	{
+		Team = "Raig",
+		Torso = game:GetService("Players").LocalPlayer.Character:WaitForChild("Torso"),
+		Armor = "None",
+		Unit = "Mutant Monstrosity"
+	}
+}
+game:GetService("Players").LocalPlayer:WaitForChild("PlayerGui"):WaitForChild("SpawnMenu"):WaitForChild("GuiFunction"):InvokeServer(unpack(args))
+
+  	end    
+})
+
+
+Tab:AddButton({
+	Name = "Plan 34 - Outbreak",
+	Callback = function()
+      		print("button pressed")
+	  local args = {
+	"SpawnUnit",
+	{
+		Team = "Raig",
+		Torso = game:GetService("Players").LocalPlayer.Character:WaitForChild("Torso"),
+		Armor = "None",
+		Unit = "Infectionous Being"
+	}
+}
+game:GetService("Players").LocalPlayer:WaitForChild("PlayerGui"):WaitForChild("SpawnMenu"):WaitForChild("GuiFunction"):InvokeServer(unpack(args))
+local args = {
+	"SpawnUnit",
+	{
+		Team = "Raig",
+		Torso = game:GetService("Players").LocalPlayer.Character:WaitForChild("Torso"),
+		Armor = "None",
+		Unit = "Infectionous Being"
+	}
+}
+game:GetService("Players").LocalPlayer:WaitForChild("PlayerGui"):WaitForChild("SpawnMenu"):WaitForChild("GuiFunction"):InvokeServer(unpack(args))
+local args = {
+	"SpawnUnit",
+	{
+		Team = "Raig",
+		Torso = game:GetService("Players").LocalPlayer.Character:WaitForChild("Torso"),
+		Armor = "None",
+		Unit = "Infectionous Being"
+	}
+}
+game:GetService("Players").LocalPlayer:WaitForChild("PlayerGui"):WaitForChild("SpawnMenu"):WaitForChild("GuiFunction"):InvokeServer(unpack(args))
+local args = {
+	"SpawnUnit",
+	{
+		Team = "Raig",
+		Torso = game:GetService("Players").LocalPlayer.Character:WaitForChild("Torso"),
+		Armor = "None",
+		Unit = "Infectionous Being"
+	}
+}
+game:GetService("Players").LocalPlayer:WaitForChild("PlayerGui"):WaitForChild("SpawnMenu"):WaitForChild("GuiFunction"):InvokeServer(unpack(args))
+local args = {
+	"SpawnUnit",
+	{
+		Team = "Raig",
+		Torso = game:GetService("Players").LocalPlayer.Character:WaitForChild("Torso"),
+		Armor = "None",
+		Unit = "Infectionous Being"
+	}
+}
+game:GetService("Players").LocalPlayer:WaitForChild("PlayerGui"):WaitForChild("SpawnMenu"):WaitForChild("GuiFunction"):InvokeServer(unpack(args))
+local args = {
+	"SpawnUnit",
+	{
+		Team = "Raig",
+		Torso = game:GetService("Players").LocalPlayer.Character:WaitForChild("Torso"),
+		Armor = "None",
+		Unit = "Infectionous Being"
+	}
+}
+game:GetService("Players").LocalPlayer:WaitForChild("PlayerGui"):WaitForChild("SpawnMenu"):WaitForChild("GuiFunction"):InvokeServer(unpack(args))
+local args = {
+	"SpawnUnit",
+	{
+		Team = "Raig",
+		Torso = game:GetService("Players").LocalPlayer.Character:WaitForChild("Torso"),
+		Armor = "None",
+		Unit = "Infectionous Being"
+	}
+}
+game:GetService("Players").LocalPlayer:WaitForChild("PlayerGui"):WaitForChild("SpawnMenu"):WaitForChild("GuiFunction"):InvokeServer(unpack(args))
+local args = {
+	"SpawnUnit",
+	{
+		Team = "Raig",
+		Torso = game:GetService("Players").LocalPlayer.Character:WaitForChild("Torso"),
+		Armor = "None",
+		Unit = "Infectionous Being"
+	}
+}
+game:GetService("Players").LocalPlayer:WaitForChild("PlayerGui"):WaitForChild("SpawnMenu"):WaitForChild("GuiFunction"):InvokeServer(unpack(args))
+local args = {
+	"SpawnUnit",
+	{
+		Team = "Raig",
+		Torso = game:GetService("Players").LocalPlayer.Character:WaitForChild("Torso"),
+		Armor = "None",
+		Unit = "Infectionous Being"
+	}
+}
+game:GetService("Players").LocalPlayer:WaitForChild("PlayerGui"):WaitForChild("SpawnMenu"):WaitForChild("GuiFunction"):InvokeServer(unpack(args))
+local args = {
+	"SpawnUnit",
+	{
+		Team = "Raig",
+		Torso = game:GetService("Players").LocalPlayer.Character:WaitForChild("Torso"),
+		Armor = "None",
+		Unit = "Infectionous Being"
+	}
